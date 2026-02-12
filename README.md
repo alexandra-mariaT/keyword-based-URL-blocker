@@ -1,4 +1,4 @@
-🛡️ Keyword based URL-blocker
+# 🛡️ Keyword based URL-blocker
 
 A simple Windows utility to block web content based on keywords. Built with C# WinForms and SQLite.
 
